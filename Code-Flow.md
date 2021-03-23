@@ -1,4 +1,3 @@
 There are several fundamental parameters that must be defined in order for the code to work properly. Fortunately these are preset but can be altered as desired.
-```c++
-Keithley 2450
-```
+
+The overall methodology for the code is to track the individual electrons. The code is setup to take the Geant4 truth information and produce "real electrons". Such electrons are then diffused in X, Y, and T. After being diffused they are grouped by pixel id then sorted by time. This produces the "pixel_info" object. This object can then look at electrons over time for a single pixel, and as such is used to make the reset. the reset is made by continuously adding the charge to a counter and checking when the threshold is crossed. once the threshold is reached the info is saved then the object is written into the root file.  
