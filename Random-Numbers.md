@@ -1,0 +1,3 @@
+The random number generator is an adaption of `XorShift256` (http://prng.di.unimi.it/xoshiro256plusplus.c) with the ability to take a seed that is generated via `SplitMix64` (http://prng.di.unimi.it/splitmix64.c). This random number generator is implemented for its speed, since the generator is called a lot it also helps that it can be called 2^128 (~3.4x10^38) times before it overlaps. The generator contained in `Random_Generator` has been wrapped up in a class to make it more user friendly.
+
+The actual random number distributions are made in `Random`. Where a uniform, Gaussian, Poisson, and Gamma distribution functions are built in. The Make_Gaussian_Noise function is also located here and currently being developed. 
