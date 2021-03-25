@@ -1,4 +1,4 @@
-Welcome to the Q_PIX_RTD wiki!
+## Welcome to the Q_PIX_RTD wiki!
 
 Here lets quickly walk through the `EXAMPLE` and point to where relevant code lives.
 
