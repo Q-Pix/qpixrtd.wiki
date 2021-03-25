@@ -1,6 +1,48 @@
 ## Welcome to the Q_PIX_RTD wiki!
 
-Here lets quickly walk through the `EXAMPLE` and point to where relevant code lives.
+### An introduction 
+The code base for generating the Reset Time Delay (RTD) is described in this wiki. This code is specifically formulated to accept the input form [QPIX_G4](https://github.com/Q-Pix/Q_PIX_GEANT4) and produce the appropriate response. Such response takes into account the physics of the electron propagation in liquid argon, the charge lost due to recombination, as well as the response of the front end electronics which are responsible for integrating the charge and producing the response. 
+
+### WIKI Guide
+Here in the main page of the wiki we will go through grabbing the project, building, and running the example. For details about the classes/CPP files please see the pages on the right. 
+
+### Software Requirements
+This package requires `ROOT` to be setup, and uses `C++17` and `Boost`. The software versions this was developed with are
+```
+cmake version 3.15.5
+make  version 3.81
+ROOT  Version: 6.18/04
+```
+
+### Building
+Firstly we need to clone the directory, so you should open a terminal and go to a directory you want the project to be in
+```
+git clone https://github.com/Q-Pix/Q_PIX_RTD.git
+```
+Once cloned you should go into the directory (e.g. `cd Q_PIX_RTD`), and now we will build the project.
+
+For simplicity the building and sourcing the relevant paths is all in the same script (`setup.sh`). EVERY TIME you open a new terminal you need to run this script! otherwise the paths wont be defined. Build the project with 
+``` 
+bash setup.sh
+```
+This will define the paths then move into the build directory and run cmake and make etc..
+Thats it should just compile, If it dose not there is likely something not installed. 
+
+If you are having an issue here reach out to Austin or Johnny and we can set this sorted out. 
+
+### Make the Example
+The example will run through 100 marley events that were generated with the geant4 package. It will run through all functions to produce a QPIX response. It takes an input file fom the geant4 step and outputs a file that is similar to an expected output with a pixel location and reset time. and output a new root file.
+
+Once the environment is sourced (the previous step) the example can be made and ran via
+```
+cd EXAMPLE/build
+cmake ..
+make 
+cd ..
+./build/EXAMPLE
+```
+
+### Here lets quickly walk through the `EXAMPLE` and point to where relevant code lives.
 
 After the includes and clocking (so we know how long it takes) we get into the actual RTD setups. The first thing is to set up the random generator, with a given seed, then generate the noise vector. The noise vector is used so we can call the generator less. 
 
