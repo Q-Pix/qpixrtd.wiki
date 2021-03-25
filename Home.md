@@ -1,7 +1,7 @@
 ## Welcome to the Q_PIX_RTD wiki!
 
 ### An introduction 
-The code base for generating the Reset Time Delay (RTD) is described in this wiki. This code is specifically formulated to accept the input form [QPIX_G4](https://github.com/Q-Pix/Q_PIX_GEANT4) and produce the appropriate response. Such response takes into account the physics of the electron propagation in liquid argon, the charge lost due to recombination, as well as the response of the front end electronics which are responsible for integrating the charge and producing the response. 
+The code base for generating the Reset Time Delay (RTD) is described in this wiki. This code is specifically formulated to accept the input form [QPIX_G4](https://github.com/Q-Pix/Q_PIX_GEANT4) and produce the appropriate response. Such response takes into account the physics of the electron propagation in liquid argon, the charge lost due to recombination, as well as the response of the front end electronics which are responsible for integrating the charge and producing the resets. 
 
 ### WIKI Guide
 Here in the main page of the wiki we will go through grabbing the project, building, and running the example. For details about the classes/CPP files please see the pages on the right. 
