@@ -2,7 +2,7 @@
 
 Here lets quickly walk through the `EXAMPLE` and point to where relevant code lives.
 
-After the includes and cocking (so we know how long it takes) we get into the actual RTD setups. The first thing is to set up the random generator, with a given seed, then generate the noise vector. The noise vector is used so we can call the generator less. 
+After the includes and clocking (so we know how long it takes) we get into the actual RTD setups. The first thing is to set up the random generator, with a given seed, then generate the noise vector. The noise vector is used so we can call the generator less. 
 
 ```cpp
 // changing the seed for the random numbergenerator and generating the noise vector 
