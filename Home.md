@@ -42,6 +42,8 @@ cd ..
 ./build/EXAMPLE
 ```
 
+The data file used in the `EXAMPLE` is located [HERE](https://drive.google.com/drive/folders/1MoZ1Rm_FJcrSPfKmD7fV9A1rbOf5MrpD?usp=sharing).
+
 ### Here lets quickly walk through the `EXAMPLE` and point to where relevant code lives.
 
 After the includes and clocking (so we know how long it takes) we get into the actual RTD setups. The first thing is to set up the random generator, with a given seed, then generate the noise vector. The noise vector is used so we can call the generator less. 
