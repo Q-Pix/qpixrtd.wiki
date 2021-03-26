@@ -43,6 +43,14 @@ cd ..
 ```
 
 The data file used in the `EXAMPLE` is located [HERE](https://drive.google.com/drive/folders/1MoZ1Rm_FJcrSPfKmD7fV9A1rbOf5MrpD?usp=sharing).
+You can either download it directly and place it in the `EXAMPLE` folder or you can grab it with `wget` (`brew install wget` if you dont have it).
+Then form the `Q_PIX_RTD` directory 
+```bash
+cd EXAMPLE/
+wget --no-check-certificate 'https://docs.google.com/uc?export=download&id=1XH48pZrZCLwkNKSq5EbOsYYNtIiUFGhp' -O MARLEY_100Events.root
+``` 
+
+
 
 ### Here lets quickly walk through the `EXAMPLE` and point to where relevant code lives.
 
