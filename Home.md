@@ -50,7 +50,10 @@ cd EXAMPLE/
 wget --no-check-certificate 'https://docs.google.com/uc?export=download&id=1XH48pZrZCLwkNKSq5EbOsYYNtIiUFGhp' -O MARLEY_100Events.root
 ``` 
 
-
+The example can be ran from the `EXAMPLE` directory via
+```bash
+./EXAMPLE MARLEY_100Events.root MARLEY_100Events_RTD.root
+```
 
 ### Here lets quickly walk through the `EXAMPLE` and point to where relevant code lives.
 
