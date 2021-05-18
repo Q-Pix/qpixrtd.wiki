@@ -23,7 +23,7 @@ Once cloned you should go into the directory (e.g. `cd Q_PIX_RTD`), and now we w
 
 For simplicity the building and sourcing the relevant paths is all in the same script (`setup.sh`). EVERY TIME you open a new terminal you need to run this script! otherwise the paths wont be defined. Build the project with 
 ``` 
-bash setup.sh
+source setup.sh
 ```
 This will define the paths then move into the build directory and run cmake and make etc..
 Thats it should just compile, If it dose not there is likely something not installed. 
