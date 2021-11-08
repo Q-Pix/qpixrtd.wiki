@@ -17,7 +17,7 @@ ROOT  Version: 6.18/04
 ### Building
 Firstly we need to clone the directory, so you should open a terminal and go to a directory you want the project to be in
 ```
-git clone https://github.com/Q-Pix/Q_PIX_RTD.git
+git clone git@github.com:q-pix/q_pix_rtd.git
 ```
 Once cloned you should go into the directory (e.g. `cd Q_PIX_RTD`), and now we will build the project.
 
