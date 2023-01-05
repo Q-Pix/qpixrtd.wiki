@@ -31,7 +31,7 @@ If it isn't your first time using the repository since cloning, you need only ru
 ``` 
 source setup.sh
 ```
-before doing any work as this will define your paths each time you use it in a new terminal.
+before doing any work as this will define your paths each time you use it in a new terminal. By only running 'setup.sh' you avoid having to run through cmake every time you want to use the repository.
 
 If you are having an issue here reach out to Austin or Johnny and we can set this sorted out. 
 
