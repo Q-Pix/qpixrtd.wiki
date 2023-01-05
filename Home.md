@@ -21,12 +21,17 @@ git clone git@github.com:Q-Pix/qpixrtd.git
 ```
 Once cloned you should go into the directory (e.g. `cd qpixrtd`), and now we will build the project.
 
-For simplicity the building and sourcing the relevant paths is all in the same script (`setup.sh`). EVERY TIME you open a new terminal you need to run this script! otherwise the paths wont be defined. Build the project with 
+Building and sourcing the relevant paths are controlled using the 'build.sh' script and the 'setup.sh' script. When using for the first time, you must build the project by running 
+```
+source build.sh
+```
+This will call 'source setup.sh' as part of the script so you don't have to. This will define the paths then move into the build directory and run cmake and make etc.. From there it should just compile, If it does not there is likely something not installed.
+
+If it isn't your first time using the repository since cloning, you need only run 
 ``` 
 source setup.sh
 ```
-This will define the paths then move into the build directory and run cmake and make etc..
-Thats it should just compile, If it dose not there is likely something not installed. 
+before doing any work as this will define your paths each time you use it in a new terminal.
 
 If you are having an issue here reach out to Austin or Johnny and we can set this sorted out. 
 
