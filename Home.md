@@ -23,7 +23,7 @@ Once cloned you should go into the directory (e.g. `cd qpixrtd`), and now we wil
 
 Building and sourcing the relevant paths are controlled using the 'build.sh' script and the 'setup.sh' script. When using for the first time, you must build the project by running 
 ```
-source build.sh
+./build.sh
 ```
 This will call 'source setup.sh' as part of the script so you don't have to. This will define the paths then move into the build directory and run cmake and make etc.. From there it should just compile, If it does not there is likely something not installed.
 
